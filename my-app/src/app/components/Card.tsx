@@ -1,25 +1,41 @@
 import React from 'react';
+import Image from 'next/image';
+import dados from "./dados-mock-card.json";
 
-const Card = () => {
+type Produto = {
+  id: number;
+  name: string;
+  price: number;
+  description: string;
+  category: string;
+  stock: number;
+  image: string;
+}
+
+const produtos: Produto[] = dados as unknown as Produto[];
+
+const Card: React.FC = () => {
   return (
-    <div className="grid-4 flex items-left mt-6 ml-20">
-      <div className="max-w-sm rounded overflow-hidden shadow-lg">
-        <div className="px-6 py-4">
-          <div className="font-bold text-xl mb-2">Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops</div>
-          <p className="text-gray-700 text-base">
-            Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday
-            essentials in the main compartment, and head out!
-          </p>
-             <img className="w-full" src="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg" alt="Produto Exemplo" />
-
-        </div>
-        <div className="px-6 pt-4 pb-2"> 
-          <span className="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2">$109.95</span>
-          <span className="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700 mr-2 mb-2"></span>
-        </div>
+    <div className="container mx-auto mt-6 px-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        {produtos.map((produto) => (
+          <article key={produto.id} className="bg-white rounded overflow-hidden shadow-lg">
+            <div className="relative w-full h-56">
+              <Image src={produto.image || 'https://picsum.photos/seed/fallback/400/400'} alt={produto.name} fill className="object-cover" />
+            </div>
+            <div className="px-6 py-4">
+              <h3 className="font-bold text-lg mb-2">{produto.name}</h3>
+              <p className="text-black text-sm line-clamp-3">{produto.description}</p>
+            </div>
+            <div className="px-6 pb-4 flex items-center justify-between">
+              <span className="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-black">${produto.price.toFixed(2)}</span>
+              <span className="text-sm text-black">Estoque: {produto.stock}</span>
+            </div>
+          </article>
+        ))}
       </div>
     </div>
-  )
+  );
 };
 
 export default Card;

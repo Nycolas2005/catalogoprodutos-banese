@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Fone de Ouvido Bluetooth",
+    "description": "Fone sem fio com cancelamento de ruído e bateria de longa duração.",
+    "price": 199.9,
+    "category": "Eletrônicos",
+    "stock": 42,
+    "image": "https://picsum.photos/seed/fone/400/400"
+  },
+  {
+    "id": 2,
+    "name": "Smartwatch Pulse X",
+    "description": "Relógio inteligente com monitoramento cardíaco e notificações por app.",
+    "price": 349.0,
+    "category": "Eletrônicos",
+    "stock": 15,
+    "image": "https://picsum.photos/seed/smartwatch/400/400"
+  },
+  {
+    "id": 3,
+    "name": "Camisa Oversized Masculina",
+    "description": "Camisa de algodão premium com corte reto e gola estilizada.",
+    "price": 129.99,
+    "category": "Moda Masculina",
+    "stock": 23,
+    "image": "https://picsum.photos/seed/camisa/400/400"
+  },
+  {
+    "id": 4,
+    "name": "Tênis Esportivo WaveRunner",
+    "description": "Tênis leve e respirável para corrida e treino.",
+    "price": 289.9,
+    "category": "Calçados",
+    "stock": 33,
+    "image": "https://picsum.photos/seed/tenis/400/400"
+  },
+  {
+    "id": 5,
+    "name": "Base Líquida Matte",
+    "description": "Base de alta cobertura com acabamento matte e longa duração.",
+    "price": 89.9,
+    "category": "Beleza",
+    "stock": 60,
+    "image": "https://picsum.photos/seed/base/400/400"
+  },
+  {
+    "id": 6,
+    "name": "Cadeira Gamer Reclinável",
+    "description": "Cadeira ergonômica com apoio lombar e regulagem de altura.",
+    "price": 899.9,
+    "category": "Móveis",
+    "stock": 8,
+    "image": "https://picsum.photos/seed/cadeira/400/400"
+  },
+  {
+    "id": 7,
+    "name": "Notebook UltraBook 15”",
+    "description": "Notebook leve com processador Intel i7 e SSD de 512GB.",
+    "price": 4599.9,
+    "category": "Informática",
+    "stock": 5,
+    "image": "https://picsum.photos/seed/notebook/400/400"
+  },
+  {
+    "id": 8,
+    "name": "Cafeteira Automática ProBrew",
+    "description": "Cafeteira com moagem automática e ajuste de intensidade.",
+    "price": 749.9,
+    "category": "Eletrodomésticos",
+    "stock": 12,
+    "image": "https://picsum.photos/seed/cafeteira/400/400"
+  },
+  {
+    "id": 9,
+    "name": "Jaqueta Jeans Unissex",
+    "description": "Jaqueta jeans vintage com bolsos frontais e botões metálicos.",
+    "price": 199.9,
+    "category": "Moda",
+    "stock": 27,
+    "image": "https://picsum.photos/seed/jaqueta/400/400"
+  },
+  {
+    "id": 10,
+    "name": "Luminária LED de Mesa",
+    "description": "Luminária ajustável com luz branca e amarela e controle touch.",
+    "price": 119.9,
+    "category": "Casa & Decoração",
+    "stock": 30,
+    "image": "https://picsum.photos/seed/luminaria/400/400"
+  }
+]
